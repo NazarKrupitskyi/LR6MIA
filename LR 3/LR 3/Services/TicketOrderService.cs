@@ -1,4 +1,5 @@
 ﻿using AutoMapper;
+using LR_3.Command;
 using LR_3.DBCommunication.Repositories.Interfaces;
 using LR_3.DTO.TicketOrder;
 using LR_3.FactoriesProccesing;
@@ -12,15 +13,17 @@ namespace LR_3.Services
         private readonly ITicketOrderReposetory _orderRepo;
         private readonly IEventRepository _eventRepo;
         private readonly ITicketTierReposetory _tierRepo;
+        private readonly Invoker _invoker;
         private readonly IMapper _mapper;
         private readonly TicketPriceFactory _factory;
-        public TicketOrderService(ITicketOrderReposetory orderRepo,IEventRepository eventRepo, ITicketTierReposetory tierRepo, IMapper mapper, TicketPriceFactory factory)
+        public TicketOrderService(ITicketOrderReposetory orderRepo,IEventRepository eventRepo, ITicketTierReposetory tierRepo, IMapper mapper, TicketPriceFactory factory, Invoker invoker)
         {
             _orderRepo = orderRepo;
             _eventRepo = eventRepo;
             _tierRepo = tierRepo;
             _mapper = mapper;
             _factory = factory;
+            _invoker = invoker;
         }
 
 
@@ -171,6 +174,21 @@ namespace LR_3.Services
             }
 
             return $"Успішно скасовано {eventOrders.Count} замовлень. Загальна сума повернення: {totalRefunded} грн.";
+        }
+        public async Task ConfirmPaymentAsync(string orderId)
+        {
+            ICommand command = new ConfirmOrderPaymentCommand(_orderRepo, orderId);
+            await _invoker.Run(command);
+        }
+
+        public async Task CancelOrderAsync(string orderId, int seatsToReturn)
+        {
+            ICommand command = new CancelOrderCommand(_orderRepo, _tierRepo, orderId, seatsToReturn);
+            await _invoker.Run(command);
+        }
+        public async Task UndoLastOrderActionAsync()
+        {
+            await _invoker.Undo();
         }
     }
 }

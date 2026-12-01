@@ -13,5 +13,8 @@ namespace LR_3.Services.Interface
         Task<bool> DeleteOrderAsync(string id);
         Task<TicketOrderResponseDTO> PayOrderAsync(string id);
         Task<string> MassRefundAsync(string eventId);
+        Task ConfirmPaymentAsync(string orderId);
+        Task CancelOrderAsync(string orderId, int seatsToReturn);
+        Task UndoLastOrderActionAsync();
     }
 }

@@ -2,6 +2,7 @@ using FluentValidation;
 using FluentValidation.AspNetCore;
 using LR_3;
 using LR_3.BridgeProccesing.Implementation;
+using LR_3.Command;
 using LR_3.DBCommunication.Repositories;
 using LR_3.DBCommunication.Repositories.Interfaces;
 using LR_3.FactoriesProccesing;
@@ -62,6 +63,7 @@ builder.Services.AddScoped<CsvReportFormatter>();
 builder.Services.AddScoped<JsonReportFormatter>();
 builder.Services.AddScoped<PlainTextReportFormatter>();
 builder.Services.AddScoped<IEventReportsService, EventReportsService>();
+builder.Services.AddSingleton<Iinvoker,Invoker>();
 // Реєструємо саму фабрику
 builder.Services.AddScoped<TicketPriceFactory>();
 // Add services to the container.

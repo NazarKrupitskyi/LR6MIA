@@ -3,52 +3,32 @@
   "WorkspaceRootPath": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\services\\eventreportsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\services\\eventreportsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\controllers\\eventcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\controllers\\eventcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\bridgeproccesing\\abstraction\\eventreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\bridgeproccesing\\abstraction\\eventreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7C85078D-6F09-44E2-2390-8E8F61CF46AB}|TICKETTIERTEST\\TicketTierTest\\TicketTierTest.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\tickettiertest\\tickettiertest\\tickettiertest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{7C85078D-6F09-44E2-2390-8E8F61CF46AB}|TICKETTIERTEST\\TicketTierTest\\TicketTierTest.csproj|solutionrelative:tickettiertest\\tickettiertest\\tickettiertest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\bridgeproccesing\\abstraction\\refinedreports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\bridgeproccesing\\abstraction\\refinedreports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\services\\interfaces\\ieventreportsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\services\\interfaces\\ieventreportsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\services\\interfaces\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\services\\interfaces\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\bridgeproccesing\\implementation\\ireportformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\bridgeproccesing\\implementation\\ireportformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\bridgeproccesing\\implementation\\reportformatters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\bridgeproccesing\\implementation\\reportformatters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\factoriesproccesing\\ticketpricefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\factoriesproccesing\\ticketpricefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\bridgeproccesing\\implementation\\ireportformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\bridgeproccesing\\implementation\\ireportformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\bridgeproccesing\\abstraction\\eventreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\bridgeproccesing\\abstraction\\eventreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\bridgeproccesing\\abstraction\\refinedreports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\bridgeproccesing\\abstraction\\refinedreports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\controllers\\eventcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\controllers\\eventcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\services\\ticketorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -61,6 +41,26 @@
     {
       "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\services\\interfaces\\iticketpriceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\services\\interfaces\\iticketpriceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\factoriesproccesing\\ticketpricefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\factoriesproccesing\\ticketpricefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\services\\interfaces\\ieventreportsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\services\\interfaces\\ieventreportsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\services\\interfaces\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\services\\interfaces\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C85078D-6F09-44E2-2390-8E8F61CF46AB}|TICKETTIERTEST\\TicketTierTest\\TicketTierTest.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\tickettiertest\\tickettiertest\\tickettiertest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7C85078D-6F09-44E2-2390-8E8F61CF46AB}|TICKETTIERTEST\\TicketTierTest\\TicketTierTest.csproj|solutionrelative:tickettiertest\\tickettiertest\\tickettiertest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\models\\tickettier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -249,103 +249,100 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 6,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "EventReportsService.cs",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\EventReportsService.cs",
-              "RelativeDocumentMoniker": "LR 3\\Services\\EventReportsService.cs",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\EventReportsService.cs",
-              "RelativeToolTip": "LR 3\\Services\\EventReportsService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAqwAoAAAA1AAAAAAAAAA==",
+              "Title": "ReportFormatters.cs",
+              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\BridgeProccesing\\Implementation\\ReportFormatters.cs",
+              "RelativeDocumentMoniker": "LR 3\\BridgeProccesing\\Implementation\\ReportFormatters.cs",
+              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\BridgeProccesing\\Implementation\\ReportFormatters.cs",
+              "RelativeToolTip": "LR 3\\BridgeProccesing\\Implementation\\ReportFormatters.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCsAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T17:50:02Z",
+              "WhenOpened": "2026-11-19T17:34:52.742Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TicketPriceService.cs",
+              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\TicketPriceService.cs",
+              "RelativeDocumentMoniker": "LR 3\\Services\\TicketPriceService.cs",
+              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\TicketPriceService.cs",
+              "RelativeToolTip": "LR 3\\Services\\TicketPriceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T16:04:26.253Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "IEventReportsService.cs",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\Interfaces\\IEventReportsService.cs",
-              "RelativeDocumentMoniker": "LR 3\\Services\\Interfaces\\IEventReportsService.cs",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\Interfaces\\IEventReportsService.cs",
-              "RelativeToolTip": "LR 3\\Services\\Interfaces\\IEventReportsService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABdAAAAAAAAAA==",
+              "Title": "TicketOrderService.cs",
+              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\TicketOrderService.cs",
+              "RelativeDocumentMoniker": "LR 3\\Services\\TicketOrderService.cs",
+              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\TicketOrderService.cs",
+              "RelativeToolTip": "LR 3\\Services\\TicketOrderService.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAkwF4AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T17:49:40.162Z"
+              "WhenOpened": "2026-10-31T14:04:13.052Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "RefinedReports.cs",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\BridgeProccesing\\Abstraction\\RefinedReports.cs",
-              "RelativeDocumentMoniker": "LR 3\\BridgeProccesing\\Abstraction\\RefinedReports.cs",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\BridgeProccesing\\Abstraction\\RefinedReports.cs",
-              "RelativeToolTip": "LR 3\\BridgeProccesing\\Abstraction\\RefinedReports.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAowCgAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T17:40:59.344Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "EventReport.cs",
               "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\BridgeProccesing\\Abstraction\\EventReport.cs",
               "RelativeDocumentMoniker": "LR 3\\BridgeProccesing\\Abstraction\\EventReport.cs",
               "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\BridgeProccesing\\Abstraction\\EventReport.cs",
               "RelativeToolTip": "LR 3\\BridgeProccesing\\Abstraction\\EventReport.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-19T17:38:46.433Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "IEventService.cs",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\Interfaces\\IEventService.cs",
-              "RelativeDocumentMoniker": "LR 3\\Services\\Interfaces\\IEventService.cs",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\Interfaces\\IEventService.cs",
-              "RelativeToolTip": "LR 3\\Services\\Interfaces\\IEventService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "RefinedReports.cs",
+              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\BridgeProccesing\\Abstraction\\RefinedReports.cs",
+              "RelativeDocumentMoniker": "LR 3\\BridgeProccesing\\Abstraction\\RefinedReports.cs",
+              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\BridgeProccesing\\Abstraction\\RefinedReports.cs",
+              "RelativeToolTip": "LR 3\\BridgeProccesing\\Abstraction\\RefinedReports.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-25T09:55:53.858Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "EventController.cs",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Controllers\\EventController.cs",
-              "RelativeDocumentMoniker": "LR 3\\Controllers\\EventController.cs",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Controllers\\EventController.cs",
-              "RelativeToolTip": "LR 3\\Controllers\\EventController.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAA9wCMAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-25T11:11:06.475Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Program.cs",
-              "RelativeDocumentMoniker": "LR 3\\Program.cs",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Program.cs",
-              "RelativeToolTip": "LR 3\\Program.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAjwD8AAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-25T16:53:55.928Z",
+              "WhenOpened": "2026-11-19T17:40:59.344Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "IReportFormatter.cs",
+              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\BridgeProccesing\\Implementation\\IReportFormatter.cs",
+              "RelativeDocumentMoniker": "LR 3\\BridgeProccesing\\Implementation\\IReportFormatter.cs",
+              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\BridgeProccesing\\Implementation\\IReportFormatter.cs",
+              "RelativeToolTip": "LR 3\\BridgeProccesing\\Implementation\\IReportFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T17:26:27.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EventReportsService.cs",
+              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\EventReportsService.cs",
+              "RelativeDocumentMoniker": "LR 3\\Services\\EventReportsService.cs",
+              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\EventReportsService.cs",
+              "RelativeToolTip": "LR 3\\Services\\EventReportsService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAuwEUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T17:50:02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "EventService.cs",
               "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\EventService.cs",
               "RelativeDocumentMoniker": "LR 3\\Services\\EventService.cs",
@@ -359,6 +356,67 @@
             {
               "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "EventController.cs",
+              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Controllers\\EventController.cs",
+              "RelativeDocumentMoniker": "LR 3\\Controllers\\EventController.cs",
+              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Controllers\\EventController.cs",
+              "RelativeToolTip": "LR 3\\Controllers\\EventController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAuwDAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-25T11:11:06.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ITicketPriceService.cs",
+              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\Interfaces\\ITicketPriceService.cs",
+              "RelativeDocumentMoniker": "LR 3\\Services\\Interfaces\\ITicketPriceService.cs",
+              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\Interfaces\\ITicketPriceService.cs",
+              "RelativeToolTip": "LR 3\\Services\\Interfaces\\ITicketPriceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T15:53:22.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TicketPriceFactory.cs",
+              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\FactoriesProccesing\\TicketPriceFactory.cs",
+              "RelativeDocumentMoniker": "LR 3\\FactoriesProccesing\\TicketPriceFactory.cs",
+              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\FactoriesProccesing\\TicketPriceFactory.cs",
+              "RelativeToolTip": "LR 3\\FactoriesProccesing\\TicketPriceFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T16:47:12.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IEventReportsService.cs",
+              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\Interfaces\\IEventReportsService.cs",
+              "RelativeDocumentMoniker": "LR 3\\Services\\Interfaces\\IEventReportsService.cs",
+              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\Interfaces\\IEventReportsService.cs",
+              "RelativeToolTip": "LR 3\\Services\\Interfaces\\IEventReportsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T17:49:40.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IEventService.cs",
+              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\Interfaces\\IEventService.cs",
+              "RelativeDocumentMoniker": "LR 3\\Services\\Interfaces\\IEventService.cs",
+              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\Interfaces\\IEventService.cs",
+              "RelativeToolTip": "LR 3\\Services\\Interfaces\\IEventService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-25T09:55:53.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "TicketTierTest.csproj",
               "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\TICKETTIERTEST\\TicketTierTest\\TicketTierTest.csproj",
               "RelativeDocumentMoniker": "TICKETTIERTEST\\TicketTierTest\\TicketTierTest.csproj",
@@ -366,68 +424,19 @@
               "RelativeToolTip": "TICKETTIERTEST\\TicketTierTest\\TicketTierTest.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-18T16:30:09.456Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "IReportFormatter.cs",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\BridgeProccesing\\Implementation\\IReportFormatter.cs",
-              "RelativeDocumentMoniker": "LR 3\\BridgeProccesing\\Implementation\\IReportFormatter.cs",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\BridgeProccesing\\Implementation\\IReportFormatter.cs",
-              "RelativeToolTip": "LR 3\\BridgeProccesing\\Implementation\\IReportFormatter.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T17:26:27.669Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ReportFormatters.cs",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\BridgeProccesing\\Implementation\\ReportFormatters.cs",
-              "RelativeDocumentMoniker": "LR 3\\BridgeProccesing\\Implementation\\ReportFormatters.cs",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\BridgeProccesing\\Implementation\\ReportFormatters.cs",
-              "RelativeToolTip": "LR 3\\BridgeProccesing\\Implementation\\ReportFormatters.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T17:34:52.742Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "TicketPriceFactory.cs",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\FactoriesProccesing\\TicketPriceFactory.cs",
-              "RelativeDocumentMoniker": "LR 3\\FactoriesProccesing\\TicketPriceFactory.cs",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\FactoriesProccesing\\TicketPriceFactory.cs",
-              "RelativeToolTip": "LR 3\\FactoriesProccesing\\TicketPriceFactory.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T16:47:12.542Z"
+              "WhenOpened": "2026-11-18T16:30:09.456Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "TicketPriceService.cs",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\TicketPriceService.cs",
-              "RelativeDocumentMoniker": "LR 3\\Services\\TicketPriceService.cs",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\TicketPriceService.cs",
-              "RelativeToolTip": "LR 3\\Services\\TicketPriceService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAApAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Program.cs",
+              "RelativeDocumentMoniker": "LR 3\\Program.cs",
+              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Program.cs",
+              "RelativeToolTip": "LR 3\\Program.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAjwD8AAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T16:04:26.253Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "TicketOrderService.cs",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\TicketOrderService.cs",
-              "RelativeDocumentMoniker": "LR 3\\Services\\TicketOrderService.cs",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\TicketOrderService.cs",
-              "RelativeToolTip": "LR 3\\Services\\TicketOrderService.cs",
-              "ViewState": "AgIAAD4AAAAAAAAAAAAswFkAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T14:04:13.052Z"
+              "WhenOpened": "2026-10-25T16:53:55.928Z"
             },
             {
               "$type": "Document",
@@ -440,18 +449,6 @@
               "ViewState": "AgIAAAkAAAAAAAAAAAAAAEwAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-25T10:30:21.859Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ITicketPriceService.cs",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\Interfaces\\ITicketPriceService.cs",
-              "RelativeDocumentMoniker": "LR 3\\Services\\Interfaces\\ITicketPriceService.cs",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\Interfaces\\ITicketPriceService.cs",
-              "RelativeToolTip": "LR 3\\Services\\Interfaces\\ITicketPriceService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T15:53:22.106Z"
             },
             {
               "$type": "Document",
@@ -475,8 +472,7 @@
               "RelativeToolTip": "LR 3\\LR 3.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-18T16:06:01.833Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-18T16:06:01.833Z"
             },
             {
               "$type": "Document",
@@ -980,6 +976,10 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-25T11:09:49.021Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
             }
           ]
         }

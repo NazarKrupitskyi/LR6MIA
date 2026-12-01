@@ -25,7 +25,8 @@ namespace LR_3.Models
         Очікування_оплати,
         Оплачено,
         Відхилено,
-        Повернено
+        Повернено,
+        Скасовано
     }
 
     public class DigitalTicket

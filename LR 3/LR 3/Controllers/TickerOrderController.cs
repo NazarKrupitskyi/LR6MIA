@@ -285,7 +285,27 @@ namespace LR_3.Controllers
             {
                 return Conflict(ex.Message);
             }
-      
+            
+        }
+        [HttpPost("{orderId}/confirm-payment")]
+        public async Task<IActionResult> ConfirmPayment(string orderId)
+        {
+            await _orderService.ConfirmPaymentAsync(orderId);
+            return Ok("Оплату замовлення підтверджено.");
+        }
+
+        [HttpPost("{orderId}/cancel")]
+        public async Task<IActionResult> CancelOrder(string orderId, [FromQuery] int seatsToReturn = 1)
+        {
+            await _orderService.CancelOrderAsync(orderId, seatsToReturn);
+            return Ok("Замовлення скасовано, місця повернуто.");
+        }
+
+        [HttpPost("undo")]  
+        public async Task<IActionResult> UndoLastAction()
+        {
+            await _orderService.UndoLastOrderActionAsync();
+            return Ok("Останню дію успішно скасовано.");
         }
     }
 }
