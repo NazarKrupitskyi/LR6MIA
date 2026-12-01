@@ -177,13 +177,13 @@ namespace LR_3.Services
         }
         public async Task ConfirmPaymentAsync(string orderId)
         {
-            ICommand command = new ConfirmOrderPaymentCommand(_orderRepo, orderId);
-            await _invoker.Run(command);
+            ICommand command = new OrderConfirm(this, _orderRepo, orderId);
+            await _invoker.Run(command);   
         }
 
         public async Task CancelOrderAsync(string orderId, int seatsToReturn)
         {
-            ICommand command = new CancelOrderCommand(_orderRepo, _tierRepo, orderId, seatsToReturn);
+            ICommand command = new OrderCancel(_orderRepo, _tierRepo, orderId, seatsToReturn);
             await _invoker.Run(command);
         }
         public async Task UndoLastOrderActionAsync()

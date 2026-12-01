@@ -3,7 +3,7 @@ using LR_3.Models;
 
 namespace LR_3.Command
 {
-    public class CancelOrderCommand : ICommand
+    public class OrderCancel : ICommand
     {
         private readonly ITicketOrderReposetory _orderRepo;
         private readonly ITicketTierReposetory _tierRepo;
@@ -11,7 +11,7 @@ namespace LR_3.Command
         private readonly int _seatsToReturn;
         private Status _previousStatus;
 
-        public CancelOrderCommand(
+        public OrderCancel(
             ITicketOrderReposetory orderRepo,
             ITicketTierReposetory tierRepo,
             string orderId,

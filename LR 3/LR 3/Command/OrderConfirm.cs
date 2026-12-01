@@ -1,23 +1,29 @@
-﻿using LR_3.Models;
+﻿using LR_3.Command;
 using LR_3.DBCommunication.Repositories;
-using LR_3.Command;
 using LR_3.DBCommunication.Repositories.Interfaces;
+using LR_3.Models;
+using LR_3.Services.Interface;
 namespace LR_3.Command
 {
 
-        public class ConfirmOrderPaymentCommand : ICommand
+        public class OrderConfirm: ICommand
         {
+            private readonly ITicketOrderService _orderService;
             private readonly ITicketOrderReposetory _orderRepo;
             private readonly string _orderId;
             private Status _previousStatus;
-
-            public ConfirmOrderPaymentCommand(ITicketOrderReposetory orderRepo, string orderId)
+            private decimal _previousTotalAmount;
+            public OrderConfirm(
+            ITicketOrderService orderService,
+            ITicketOrderReposetory orderRepo,
+            string orderId)
             {
+                _orderService = orderService;
                 _orderRepo = orderRepo;
                 _orderId = orderId;
             }
 
-            public async Task Execute()
+        public async Task Execute()
             {
                 var order = await _orderRepo.GetByIdAsync(_orderId);
                 if (order == null)
@@ -25,15 +31,11 @@ namespace LR_3.Command
                     throw new KeyNotFoundException("Замовлення не знайдено.");
                 }
 
-                if (order.status != Status.Очікування_оплати)
-                {
-                    throw new InvalidOperationException("Оплатити можна лише замовлення в статусі очікування.");
-                }
+                _previousStatus = order.status;
+                _previousTotalAmount = order.TotalAmount;
 
-                _previousStatus = order.status; 
-                order.status = Status.Оплачено;
-                await _orderRepo.UpdateAsync(order);
-            }
+                await _orderService.PayOrderAsync(_orderId);
+        }
 
             public async Task Undo()
             {
@@ -44,8 +46,11 @@ namespace LR_3.Command
                 }
 
                 order.status = _previousStatus;
+                order.TotalAmount = _previousTotalAmount;
+                order.Tickets.Clear();
+
                 await _orderRepo.UpdateAsync(order);
-            }
+        }
         }
 
        

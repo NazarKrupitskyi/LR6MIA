@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\command\\ordercancel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\command\\ordercancel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\services\\ticketorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\services\\ticketorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\controllers\\tickerordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\controllers\\tickerordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\services\\ticketorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\services\\ticketorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\command\\orderconfirm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\command\\orderconfirm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\command\\ordercancel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\command\\ordercancel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\services\\interfaces\\iticketorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -37,10 +41,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\command\\orderconfirm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|solutionrelative:lr 3\\command\\orderconfirm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2EC52034-6511-A4EB-849C-FA397200F397}|LR 3\\LR 3.csproj|d:\\\u043B\u0430\u0431\u0438\\\u043C\u0456\u0430\\\u043B\u04403\\lr6mia\\lr 3\\lr 3\\command\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -269,23 +269,46 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 1,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderConfirm.cs",
+              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Command\\OrderConfirm.cs",
+              "RelativeDocumentMoniker": "LR 3\\Command\\OrderConfirm.cs",
+              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Command\\OrderConfirm.cs",
+              "RelativeToolTip": "LR 3\\Command\\OrderConfirm.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAuwDEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T08:14:05.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TicketOrderService.cs",
+              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\TicketOrderService.cs",
+              "RelativeDocumentMoniker": "LR 3\\Services\\TicketOrderService.cs",
+              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\TicketOrderService.cs",
+              "RelativeToolTip": "LR 3\\Services\\TicketOrderService.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAUwLsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-31T14:04:13.052Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "ITicketOrderService.cs",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\Interfaces\\ITicketOrderService.cs",
-              "RelativeDocumentMoniker": "LR 3\\Services\\Interfaces\\ITicketOrderService.cs",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\Interfaces\\ITicketOrderService.cs",
-              "RelativeToolTip": "LR 3\\Services\\Interfaces\\ITicketOrderService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAoAAAAAAAAAA==",
+              "Title": "OrderCancel.cs",
+              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Command\\OrderCancel.cs",
+              "RelativeDocumentMoniker": "LR 3\\Command\\OrderCancel.cs",
+              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Command\\OrderCancel.cs",
+              "RelativeToolTip": "LR 3\\Command\\OrderCancel.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAswEcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-25T10:01:20.104Z"
+              "WhenOpened": "2026-12-01T08:16:46.713Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -295,14 +318,27 @@
               "RelativeDocumentMoniker": "LR 3\\Controllers\\TickerOrderController.cs",
               "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Controllers\\TickerOrderController.cs",
               "RelativeToolTip": "LR 3\\Controllers\\TickerOrderController.cs",
-              "ViewState": "AgIAABcBAAAAAAAAAAAUwC4BAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABcBAAAAAAAAAADwvyYBAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-25T11:36:23.406Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
+              "Title": "ITicketOrderService.cs",
+              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\Interfaces\\ITicketOrderService.cs",
+              "RelativeDocumentMoniker": "LR 3\\Services\\Interfaces\\ITicketOrderService.cs",
+              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\Interfaces\\ITicketOrderService.cs",
+              "RelativeToolTip": "LR 3\\Services\\Interfaces\\ITicketOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-25T10:01:20.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "Invoker.cs",
               "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Command\\Invoker.cs",
               "RelativeDocumentMoniker": "LR 3\\Command\\Invoker.cs",
@@ -314,32 +350,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "OrderCancel.cs",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Command\\OrderCancel.cs",
-              "RelativeDocumentMoniker": "LR 3\\Command\\OrderCancel.cs",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Command\\OrderCancel.cs",
-              "RelativeToolTip": "LR 3\\Command\\OrderCancel.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAIwEYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T08:16:46.713Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "TicketOrderService.cs",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\TicketOrderService.cs",
-              "RelativeDocumentMoniker": "LR 3\\Services\\TicketOrderService.cs",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Services\\TicketOrderService.cs",
-              "RelativeToolTip": "LR 3\\Services\\TicketOrderService.cs",
-              "ViewState": "AgIAAJMAAAAAAAAAAAAUwLwAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T14:04:13.052Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Program.cs",
               "RelativeDocumentMoniker": "LR 3\\Program.cs",
@@ -351,7 +362,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Iinvoker.cs",
               "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Command\\Iinvoker.cs",
               "RelativeDocumentMoniker": "LR 3\\Command\\Iinvoker.cs",
@@ -363,7 +374,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "TicketOrder.cs",
               "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Models\\TicketOrder.cs",
               "RelativeDocumentMoniker": "LR 3\\Models\\TicketOrder.cs",
@@ -375,7 +386,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "Event.cs",
               "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Models\\Event.cs",
               "RelativeDocumentMoniker": "LR 3\\Models\\Event.cs",
@@ -384,18 +395,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-25T13:17:06.93Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "OrderConfirm.cs",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Command\\OrderConfirm.cs",
-              "RelativeDocumentMoniker": "LR 3\\Command\\OrderConfirm.cs",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418\\\u041C\u0406\u0410\\\u041B\u04203\\LR6MIA\\LR 3\\LR 3\\Command\\OrderConfirm.cs",
-              "RelativeToolTip": "LR 3\\Command\\OrderConfirm.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBEAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T08:14:05.093Z"
             },
             {
               "$type": "Document",
@@ -1055,6 +1054,10 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-25T11:09:49.021Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
             }
           ]
         }

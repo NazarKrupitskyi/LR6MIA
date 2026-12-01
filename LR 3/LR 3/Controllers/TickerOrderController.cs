@@ -251,23 +251,23 @@ namespace LR_3.Controllers
             }
         }
 
-        [HttpPost("{id}/pay")]
-        public async Task<IActionResult> Pay(string id)
-        {
-            try
-            {
-                var paidOrder = await _orderService.PayOrderAsync(id);
-                return Ok(paidOrder);
-            }
-            catch (KeyNotFoundException ex)
-            {
-                return NotFound(ex.Message);
-            }
-            catch (InvalidOperationException ex)
-            {
-                return Conflict(ex.Message);
-            }
-        }
+        //[HttpPost("{id}/pay")]
+        //public async Task<IActionResult> Pay(string id)
+        //{
+        //    try
+        //    {
+        //        var paidOrder = await _orderService.PayOrderAsync(id);
+        //        return Ok(paidOrder);
+        //    }
+        //    catch (KeyNotFoundException ex)
+        //    {
+        //        return NotFound(ex.Message);
+        //    }
+        //    catch (InvalidOperationException ex)
+        //    {
+        //        return Conflict(ex.Message);
+        //    }
+        //}
 
         [HttpPost("mass-refund/{eventId}")]
         public async Task<IActionResult> MassRefund(string eventId)
